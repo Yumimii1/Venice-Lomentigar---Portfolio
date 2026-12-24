@@ -1,0 +1,1909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✧･ﾟ: * Wayne Venice Lomentigar's Portfolio *:･ﾟ✧</title>
+  <link rel="icon" type="image/png" href="bow.png">
+  <!-- Google Fonts Lilita One font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&family=VT323&display=swap" rel="stylesheet">
+
+  <style>
+    /*PASTEL COLOR PALETTE & GLOBAL VARIABLES*/
+    :root {
+      --pink-bg: #ffeaf2;
+      --pink-soft: #ffd6e6;
+      --pink-accent: #ff9ebc;
+      --pink-deep: #e86b97;
+      --cream: #fffdf9;
+      --lavender: #efe4ff;
+      --lavender-border: #c9b0f2;
+      --blue-pastel: #dff2ff;
+      --blue-border: #9ecdf2;
+      --mint-pastel: #e4f9ee;
+      --mint-border: #9adab9;
+      --text-main: #5e4452;      /* Dark cocoa-berry font color */
+      --text-muted: #8f6f81;
+      --border-dashed: #f2a9c4;
+      --shadow-cute: 4px 4px 0px #f5bfd4;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Lilita One', sans-serif;    /*from google fonts*/
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 1.25rem 0.75rem 2.5rem;
+
+      /* Subtle repeating pastel pink gingham background */
+    background-color: #fff0ed;
+    background-image:
+    repeating-linear-gradient(0deg,
+      transparent 0 6px,
+      #b36e8599 6px 8px,
+      transparent 8px 12px,
+      #d78fa566 12px 36px,
+      transparent 36px 42px,
+      #a5b49a99 42px 44px,
+      transparent 44px 60px),
+    repeating-linear-gradient(90deg,
+      transparent 0 6px,
+      #b36e8599 6px 8px,
+      transparent 8px 12px,
+      #d78fa566 12px 36px,
+      transparent 36px 42px,
+      #a5b49a99 42px 44px,
+      transparent 44px 60px);
+}
+
+    /* cute scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #ffeaf2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #ffacc7;
+      border-radius: 99px;
+      border: 2px solid #ffeaf2;
+    }
+
+    a {
+      color: var(--pink-deep);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    a:hover {
+      text-decoration: underline wavy;
+    }
+
+    /*box tab-like layout*/
+    .page-wrapper {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--cream);
+      border: 3px double var(--pink-accent);
+      border-radius: 16px;
+      box-shadow: 0 8px 0 rgba(242, 169, 196, 0.55), 0 12px 24px rgba(155, 95, 120, 0.12);
+      overflow: hidden;
+    }
+
+    /* Title Bar */
+    .title-bar {
+      background: linear-gradient(90deg, #ffd6e6 0%, #efe4ff 50%, #dff2ff 100%);
+      padding: 0.45rem 0.9rem;
+      border-bottom: 2px dashed var(--pink-accent);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'VT323', monospace;
+      font-size: 1.2rem;
+      letter-spacing: 0.5px;
+    }
+
+    .window-dots {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1.5px solid #fff;
+      display: inline-block;
+    }
+    .dot.pink { background: #ff8fb3; }
+    .dot.yellow { background: #ffe08a; }
+    .dot.mint { background: #96e6b3; }
+
+    /* moving bar */
+    .marquee-bar {
+      background: #fff3f8;
+      border-bottom: 2px dotted var(--border-dashed);
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 0.3rem 0;
+      font-size: 0.88rem;
+      color: var(--pink-deep);
+      font-weight: 700;
+    }
+
+    .marquee-track {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scroll-left 22s linear infinite;
+    }
+    .marquee-bar:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes scroll-left {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* header banner */
+      .site-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.55rem;
+    padding: 1.6rem 1rem 1.25rem;
+    background-color: #f8dce6;
+    background-image:
+      radial-gradient(circle, #fff9fc 2px, transparent 2.4px),
+      repeating-linear-gradient(
+        45deg,
+        rgba(196, 138, 162, 0.42) 0 1px,
+        transparent 1px 22px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        rgba(196, 138, 162, 0.42) 0 1px,
+        transparent 1px 22px
+      );
+    background-size: 22px 22px, auto, auto;
+    background-position: 0 0, 0 0, 0 0;
+    border-bottom: 2px dashed var(--pink-accent);
+  }
+    .site-header h1 {
+      position: relative;
+      z-index: 1;
+      background: rgba(255, 250, 253, 0.88);
+      padding: 0.2rem 0.85rem;
+      border-radius: 999px;
+    }
+
+    .site-title {
+      font-family: 'VT323', monospace;
+      font-size: 2.8rem;
+      line-height: 1.05;
+      color: var(--pink-deep);
+      text-shadow: 2px 2px 0 #ffd6e6, 3px 3px 0 #efe4ff;
+      margin-bottom: 0.3rem;
+    }
+
+    .site-tagline {
+      display: inline-block;
+      background: var(--cream);
+      border: 1.5px dotted var(--pink-accent);
+      border-radius: 999px;
+      padding: 0.2rem 0.95rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    /* sidebar and main infos */
+    .layout-grid {
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      gap: 1.15rem;
+      padding: 1.15rem;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .side-box {
+      background: #fff9fc;
+      border: 2px dashed var(--border-dashed);
+      border-radius: 12px;
+      padding: 0.85rem;
+      box-shadow: 3px 3px 0 #ffe0ec;
+    }
+
+    .side-box.lavender {
+      background: #faf6ff;
+      border-color: var(--lavender-border);
+      box-shadow: 3px 3px 0 #ebe0fc;
+    }
+
+    .side-box.blue {
+      background: #f5fbff;
+      border-color: var(--blue-border);
+      box-shadow: 3px 3px 0 #dcf0ff;
+    }
+
+    .box-heading {
+      font-family: 'VT323', monospace;
+      font-size: 1.3rem;
+      color: var(--pink-deep);
+      border-bottom: 1.5px dotted var(--pink-accent);
+      padding-bottom: 0.2rem;
+      margin-bottom: 0.65rem;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .side-box.lavender .box-heading {
+      color: #845ec2;
+      border-bottom-color: var(--lavender-border);
+    }
+
+    .side-box.blue .box-heading {
+      color: #4f8fbf;
+      border-bottom-color: var(--blue-border);
+    }
+
+    /* Navigation Buttons */
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .nav-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--cream);
+      border: 2px solid var(--pink-accent);
+      border-radius: 10px;
+      padding: 0.5rem 0.75rem;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 2px 2px 0 #ffd6e6;
+    }
+
+    .nav-btn:hover {
+      background: #ffeaf2;
+      transform: translateY(-2px);
+      box-shadow: 2px 4px 0 #ffb8d0;
+    }
+
+    .nav-btn.active {
+      background: linear-gradient(90deg, #ffbad2, #e5d4ff);
+      border-color: var(--pink-deep);
+      color: #4a2e3c;
+      box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.7), 2px 2px 0 #f2a9c4;
+    }
+
+    
+    .avatar-card {
+      text-align: center;
+    }
+    .avatar-frame {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 0.5rem;
+      border-radius: 50%;
+      border: 3px dotted var(--pink-accent);
+      background: #ffeaf2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .avatar-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .avatar-name {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--pink-deep);
+    }
+    .avatar-role {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Currently sidebar */
+    .status-row {
+      font-size: 0.84rem;
+      margin-bottom: 0.35rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.4rem;
+    }
+    .status-label {
+      font-weight: 800;
+      color: #7c5ea8;
+    }
+    .tiny-btn {
+      margin-top: 0.4rem;
+      width: 100%;
+      background: #efe4ff;
+      border: 1.5px solid var(--lavender-border);
+      border-radius: 8px;
+      padding: 0.3rem 0.5rem;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #6b4c9a;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .tiny-btn:hover {
+      background: #e2d1ff;
+      transform: translateY(-1px);
+    }
+
+    /* live clock yay */
+    .counter-digits {
+      font-family: 'VT323', monospace;
+      font-size: 1.55rem;
+      letter-spacing: 3px;
+      background: #5e4452;
+      color: #ffd6e6;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      display: inline-block;
+      border: 2px solid #9ecdf2;
+      margin-top: 0.25rem;
+    }
+
+    /* tab animations */
+    .main-area {
+      min-width: 0;
+    }
+
+    .tab-panel {
+      display: none;
+      animation: popIn 0.28s ease;
+    }
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: translateY(6px) scale(0.99); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .content-window {
+      background: var(--cream);
+      border: 2px solid var(--pink-accent);
+      border-radius: 14px;
+      box-shadow: var(--shadow-cute);
+      overflow: hidden;
+      margin-bottom: 1.1rem;
+    }
+
+    .content-window.lavender {
+      border-color: var(--lavender-border);
+      box-shadow: 4px 4px 0 #e4d4fc;
+    }
+
+    .content-window.blue {
+      border-color: var(--blue-border);
+      box-shadow: 4px 4px 0 #d1ebff;
+    }
+
+    .content-window.mint {
+      border-color: var(--mint-border);
+      box-shadow: 4px 4px 0 #cff2e0;
+    }
+
+    .window-header {
+      background: linear-gradient(90deg, #ffe3ee, #fff3f8);
+      padding: 0.45rem 0.85rem;
+      border-bottom: 2px dashed var(--border-dashed);
+      font-family: 'VT323', monospace;
+      font-size: 1.35rem;
+      color: var(--pink-deep);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .content-window.lavender .window-header {
+      background: linear-gradient(90deg, #efe4ff, #f9f5ff);
+      border-bottom-color: var(--lavender-border);
+      color: #7c5ea8;
+    }
+
+    .content-window.blue .window-header {
+      background: linear-gradient(90deg, #dff2ff, #f2faff);
+      border-bottom-color: var(--blue-border);
+      color: #4686b5;
+    }
+
+    .content-window.mint .window-header {
+      background: linear-gradient(90deg, #e4f9ee, #f4fdf8);
+      border-bottom-color: var(--mint-border);
+      color: #3f916a;
+    }
+
+    .window-body {
+      padding: 1rem 1.1rem;
+    }
+
+    .kaomoji {
+      font-family: 'Nunito', sans-serif;
+      color: var(--pink-deep);
+      font-weight: 700;
+    }
+
+    .photo-dump-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 0.9rem;
+    }
+    
+    .photo-card {
+      background: #fff9fc;
+      border: 2px dashed var(--lavender-border);
+      border-radius: 10px;
+      padding: 0.35rem;
+      text-align: center;
+    }
+    
+    .photo-card img {
+      width: 100%;
+      height: 105px;
+      object-fit: cover;
+      border-radius: 7px;
+      display: block;
+    }
+    
+    .photo-card figcaption {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 0.3rem;
+    }
+    .photo-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    
+    .photo-card:hover {
+      transform: translateY(-4px) rotate(-1deg);
+      box-shadow: 3px 5px 0 #ebe0fc;
+    }
+    
+    .photo-card:last-child:nth-child(3n + 1) {
+      grid-column: 1 / -1;
+    }
+    
+    .photo-card:last-child:nth-child(3n + 1) img {
+      height: 220px;
+      object-position: right 30%;
+    }
+    
+    .anime-shelf {
+      background: #faf6ff;
+      border: 1.5px dotted var(--lavender-border);
+      border-radius: 12px;
+      padding: 0.7rem 0.8rem;
+    }
+    
+    .anime-shelf-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #7c5ea8;
+      margin-bottom: 0.45rem;
+    }
+    
+    .anime-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    
+    .anime-pill {
+      background: var(--cream);
+      border: 1.5px solid var(--lavender-border);
+      border-radius: 999px;
+      padding: 0.2rem 0.65rem;
+      font-size: 0.78rem;
+      color: #6b4c9a;
+      cursor: pointer;
+      transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+    }
+    
+    .anime-pill:hover {
+      background: #efe4ff;
+      transform: translateY(-2px) scale(1.05);
+      box-shadow: 2px 3px 0 #e4d4fc;
+    }
+    
+    @media (max-width: 540px) {
+      .photo-dump-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .skills-marquee {
+      overflow: hidden;
+      width: 100%;
+      padding: 0.75rem 0;
+      -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+      mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+    }
+
+    .skills-track {
+      display: flex;
+      width: max-content;
+    }
+
+    .skills-track.slide-left {
+      animation: skills-left 22s linear infinite;
+    }
+    
+    .skills-track.slide-right {
+      animation: skills-right 24s linear infinite;
+    }
+    
+    /* pause on hover */
+    .skills-marquee:hover .skills-track {
+      animation-play-state: paused;
+    }
+    
+    .skills-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding-right: 0.85rem; /* Matches gap so the loop seam stays invisible */
+      flex-shrink: 0;
+    }
+    
+    /* strawberry milk dashed cards */
+    .skills-marquee .skills-group .sticker {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-width: 125px;
+      padding: 0.75rem 1.2rem;
+      background: #fff7fb;
+      border: 1.5px dashed #f7a1c4;
+      border-radius: 14px;
+      color: #634b54;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
+                  box-shadow 0.25s ease,
+                  background-color 0.25s ease;
+    }
+    
+    /* pop on hover without tilting awkwardly */
+    .skills-marquee .skills-group .sticker:hover {
+      transform: scale(1.08);
+      background: #fff0f7;
+      box-shadow: 0 5px 12px rgba(247, 161, 196, 0.35);
+      z-index: 2;
+    }
+    
+    /* icons and logos inside the cards */
+    .skills-marquee .skills-group .skill-icon {
+      width: 24px;
+      height: 24px;
+      padding: 0;
+      background: transparent;
+      border: none;
+      border-radius: 4px;
+      box-shadow: none;
+      object-fit: contain;
+      display: block;
+      mix-blend-mode: multiply; /* Makes white .jpg squares disappear */
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    
+    .skills-marquee .skills-group .sticker:hover .skill-icon {
+      transform: scale(1.1);
+    }
+    /* Row 1 (sliding left) - strawberry milk */
+    .skills-marquee .skills-track.slide-left .sticker {
+      background: #fff7fb;
+      border-color: #f7a1c4;
+      color: #634b54;
+    }
+    .skills-marquee .skills-track.slide-left .sticker:hover {
+      background: #fff0f7;
+      box-shadow: 0 5px 12px rgba(247, 161, 196, 0.35);
+    }
+    
+    /* Row 2 (sliding right) - lavender milk */
+    .skills-marquee .skills-track.slide-right .sticker {
+      background: #f8f3ff;
+      border-color: #c9a7eb;
+      color: #5c4969;
+    }
+    .skills-marquee .skills-track.slide-right .sticker:hover {
+      background: #f0e5ff;
+      box-shadow: 0 5px 12px rgba(201, 167, 235, 0.38);
+    }
+    @keyframes skills-left {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+    
+    @keyframes skills-right {
+      from { transform: translateX(-50%); }
+      to   { transform: translateX(0); }
+    }
+
+    /* likes / interests part */
+    .likes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.65rem;
+    }
+    .like-card {
+      background: #fff9fc;
+      border: 1.5px dashed #BDB2FF;
+      color: #853953;
+      border-radius: 10px;
+      padding: 0.6rem;
+      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    /* projects in "others" */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+    }
+    .project-card {
+      background: #fffafd;
+      border: 2px dashed var(--pink-accent);
+      border-radius: 12px;
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 3px 5px 0 #ffd6e6;
+    }
+    .project-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 0.15rem 0.5rem;
+      border-radius: 99px;
+      background: #efe4ff;
+      color: #6f4ca6;
+      margin-bottom: 0.45rem;
+    }
+    .project-card h4 {
+      font-size: 1rem;
+      color: var(--pink-deep);
+      margin-bottom: 0.35rem;
+    }
+    .project-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+    .pill-link {
+      display: inline-block;
+      text-align: center;
+      background: #ffeaf2;
+      border: 1.5px solid var(--pink-accent);
+      border-radius: 8px;
+      padding: 0.3rem 0.65rem;
+      font-size: 0.82rem;
+      color: var(--pink-deep);
+      font-weight: 800;
+    }
+    .pill-link:hover {
+      background: #ffbad2;
+      color: #4a2e3c;
+      text-decoration: none;
+    }
+    .project-card img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 0.55rem;
+      display: block;
+    }
+    
+    /* contact form with socials */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 800;
+      margin-bottom: 0.2rem;
+      color: var(--text-main);
+    }
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.55rem 0.75rem;
+      border-radius: 10px;
+      border: 2px dashed var(--pink-accent);
+      background: #fff9fc;
+      color: var(--text-main);
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-style: solid;
+      border-color: var(--pink-deep);
+      background: #fff;
+    }
+
+    .submit-btn {
+      align-self: flex-start;
+      background: linear-gradient(90deg, #ffacc7, #dcc5ff);
+      border: 2px solid var(--pink-deep);
+      border-radius: 10px;
+      padding: 0.5rem 1.2rem;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: #4a2e3c;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 #ffd6e6;
+      transition: transform 0.15s ease;
+    }
+    .submit-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .form-feedback {
+      display: none;
+      margin-top: 0.6rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: 10px;
+      background: #e4f9ee;
+      border: 2px dashed #7cc9a2;
+      color: #2c6e4e;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .social-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .social-btn {
+      flex: 1 1 120px;
+      text-align: center;
+      padding: 0.5rem 0.75rem;
+      border-radius: 10px;
+      border: 2px solid transparent;
+      font-weight: 800;
+      font-size: 0.9rem;
+      transition: transform 0.15s ease;
+    }
+    .social-btn:hover {
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+    .social-github { background: #efe4ff; border-color: #c2a6f0; color: #5b3896; }
+    .social-email { background: #ffe4ee; border-color: #f7a6c1; color: #b53d68; }
+    .social-discord { background: #dff2ff; border-color: #96cbf2; color: #2b6b9c; }
+    .social-fb { background: #dff2ff; border-color: #9ecdf2; color: #3B7597; }
+    .social-ig { background: #ffeaf2; border-color: #f7a6c1; color: #e86b97; }
+
+    /* Footer */
+    .site-footer {
+      text-align: center;
+      padding: 0.9rem;
+      background: #fff3f8;
+      border-top: 2px dashed var(--pink-accent);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Blinking tiny star */
+    .blink {
+      animation: blinkAnim 1.4s steps(2, start) infinite;
+    }
+    @keyframes blinkAnim {
+      to { opacity: 0.3; }
+    }
+
+    /*wraps for devices*/
+    @media (max-width: 720px) {
+      .layout-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+      .nav-btn {
+        flex: 1 1 calc(50% - 0.5rem);
+        justify-content: center;
+        gap: 0.35rem;
+      }
+      .site-title {
+        font-size: 2.2rem;
+      }
+    }
+    /* opening splash overlay */
+    .splash-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background-color: #fff5f9;
+      background-image:
+        linear-gradient(90deg, rgba(255, 192, 214, 0.35) 50%, transparent 50%),
+        linear-gradient(rgba(255, 192, 214, 0.35) 50%, transparent 50%);
+      background-size: 32px 32px;
+      transition: opacity 0.5s ease;
+    }
+    
+    .splash-screen.fade-out {
+      opacity: 0;
+      pointer-events: none;
+    }
+    
+    .splash-box {
+      width: 100%;
+      max-width: 340px;
+      background: var(--cream);
+      border: 2px solid var(--pink-accent);
+      border-radius: 14px;
+      box-shadow: 4px 4px 0 #f5bfd4;
+      overflow: hidden;
+      text-align: center;
+    }
+    
+    .splash-body {
+      padding: 1.5rem 1.25rem;
+    }
+    
+    .splash-title {
+      font-family: 'VT323', monospace;
+      font-size: 2rem;
+      color: var(--pink-deep);
+      margin-bottom: 0.4rem;
+    }
+    
+    .splash-text {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.1rem;
+    }
+    
+    .enter-btn {
+      background: linear-gradient(90deg, #ffacc7, #dcc5ff);
+      border: 2px solid var(--pink-deep);
+      border-radius: 999px;
+      padding: 0.5rem 1.6rem;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: #4a2e3c;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 #ffd6e6;
+      transition: transform 0.15s ease;
+    }
+    
+    .enter-btn:hover {
+      transform: translateY(-2px);
+    }
+    
+        /*moosic */
+    .music-player {
+      background: linear-gradient(135deg, #ffeaf2 0%, #ffd9ea 100%);
+      border: 2px solid var(--pink-accent);
+      border-radius: 14px;
+      padding: 0.75rem;
+      box-shadow: 3px 3px 0 #f5bfd4;
+      color: #7a5c6b;
+    }
+        
+    .mp-top {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.6rem;
+    }
+    
+    .mp-icon {
+      width: 38px;
+      height: 38px;
+      background: #fff9fc;
+      border: 1.5px solid #f7c5d8;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: #a46b82;
+      flex-shrink: 0;
+    }
+    
+    .mp-info {
+      min-width: 0;
+    }
+    
+    .mp-label {
+      font-weight: 800;
+      font-size: 0.85rem;
+      line-height: 1.1;
+    }
+    
+    .mp-title {
+      font-size: 0.78rem;
+      font-style: italic;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    
+    /* music player slider */
+    .mp-progress {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 5px;
+      border-radius: 99px;
+      background: #f0dfe6;
+      border: 1px solid #d9b8c7;
+      outline: none;
+      cursor: pointer;
+      margin-bottom: 0.65rem;
+    }
+    
+    .mp-progress::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #a46b82;
+      border: 2px solid #fff9fc;
+      cursor: pointer;
+    }
+    
+    /* prev, play and next */
+    .mp-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+    }
+    
+    .mp-skip-btn {
+      background: none;
+      border: none;
+      color: #a46b82;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    
+    .mp-skip-btn:hover {
+      transform: scale(1.15);
+    }
+    
+    .mp-play-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: none;
+      background: #a46b82;
+      color: #fff;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 2px 2px 0 rgba(164, 107, 130, 0.25);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    
+    .mp-play-btn:hover {
+      background: #8f576d;
+      transform: scale(1.06);
+    }
+    .mp-volume-row {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: 0.55rem;
+      padding-top: 0.45rem;
+      border-top: 1px dashed rgba(164, 107, 130, 0.3);
+    }
+    
+    .mp-vol-btn {
+      background: none;
+      border: none;
+      color: #a46b82;
+      font-size: 0.95rem;
+      cursor: pointer;
+      padding: 0;
+      line-height: 1;
+      transition: transform 0.15s ease;
+    }
+    
+    .mp-vol-btn:hover {
+      transform: scale(1.12);
+    }
+    
+    .mp-volume {
+      -webkit-appearance: none;
+      appearance: none;
+      flex: 1;
+      height: 4px;
+      border-radius: 99px;
+      background: #f0dfe6;
+      border: 1px solid #d9b8c7;
+      outline: none;
+      cursor: pointer;
+    }
+    
+    .mp-volume::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #a46b82;
+      border: 1.5px solid #fff9fc;
+      cursor: pointer;
+    }
+    /* code view for projects */
+    .code-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background: rgba(94, 68, 82, 0.45);
+    }
+    
+    .code-modal.open {
+      display: flex;
+    }
+    
+    .code-modal-box {
+      width: 100%;
+      max-width: 640px;
+      max-height: 82vh;
+      background: var(--cream);
+      border: 2px solid var(--pink-accent);
+      border-radius: 14px;
+      box-shadow: 4px 4px 0 #f5bfd4;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    
+    .code-modal-body {
+      padding: 0.9rem 1rem;
+      overflow: auto;
+    }
+    
+    .code-modal-body pre {
+      background: #fff5f9;
+      border: 1.5px dashed var(--pink-accent);
+      border-radius: 10px;
+      padding: 0.85rem;
+      overflow-x: auto;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 0.82rem;
+      line-height: 1.45;
+      color: #4a2e3c;
+      white-space: pre;
+    }
+    
+    .code-close-btn {
+      background: none;
+      border: none;
+      color: var(--pink-deep);
+      font-size: 1.2rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+<!-- opening screen -->
+<div class="splash-screen" id="splash-screen">
+  <div class="splash-box">
+    <div class="title-bar">
+      <div class="window-dots">
+        <span class="dot pink"></span>
+        <span class="dot yellow"></span>
+        <span class="dot mint"></span>
+      </div>
+      <span>welcome.exe</span>
+    </div>
+    <div class="splash-body">
+      <div class="splash-title">✧ Heyy! ✧</div>
+      <p class="splash-text">You Found Me (づ｡◕‿‿◕｡)づ</p>
+      <button class="enter-btn" id="enter-btn">Enter? ♡</button>
+    </div>
+  </div>
+</div>
+  <!-- main window wrap -->
+  <div class="page-wrapper">
+
+    <!-- Top Retro Browser Bar -->
+    <div class="title-bar">
+      <div class="window-dots">
+        <span class="dot pink"></span>
+        <span class="dot yellow"></span>
+        <span class="dot mint"></span>
+        <span style="margin-left: 6px;">Wayne Venice Lomentigar-portfolio.html</span>
+      </div>
+      <span>♡ BSIT - 2C</span>
+    </div>
+
+    <!-- scrolling message -->
+    <div class="marquee-bar">
+      <div class="marquee-track">
+        ⋆.ೃ࿔*:･ Welcome to my portfolio! ♡ &nbsp; • &nbsp; (づ｡◕‿‿◕｡)づ Built with HTML, CSS &amp; JS &nbsp; • &nbsp; Hover to pause! &nbsp; • &nbsp; Feel free to click and look around~ ✧･ﾟ: *
+      </div>
+    </div>
+
+    <!--header banner -->
+    <header class="site-header">
+      <h1 class="site-title">⋆ ˚｡⋆୨୧˚ My Cute Portfolio ⋆ ˚｡⋆୨୧˚</h1>
+      <p class="site-tagline"> <span class="blink">✧</span> A 2nd year student trying cute stuff <span class="blink">✧</span></p>
+    </header>
+
+    <!-- column layout -->
+    <div class="layout-grid">
+
+      <!-- sidebar -->
+      <aside class="sidebar">
+        
+        <!-- avatar circle -->
+        <div class="side-box avatar-card">
+          <div class="avatar-frame" aria-label="My Profile">
+           <img src="ermm cat.jpg" alt="Kitty" />
+          </div>
+          <div class="avatar-name">Wayne Venice Lomentigar ♡</div>
+          <div class="avatar-role">gamer • student • singer</div>
+        </div>
+        
+        <!-- music player -->
+        <div class="music-player">
+          <div class="mp-top">
+            <div class="mp-icon">♫</div>
+            <div class="mp-info">
+              <div class="mp-label">Now playing...</div>
+              <div class="mp-title" id="mp-title">deadman 死人</div>
+            </div>
+          </div>
+        
+          <input type="range" class="mp-progress" id="mp-progress" value="0" min="0" max="100" step="0.1" />
+        
+          <div class="mp-controls">
+            <button class="mp-skip-btn" id="mp-prev" title="Previous song">⏮</button>
+            <button class="mp-play-btn" id="mp-play" title="Play / Pause">▶</button>
+            <button class="mp-skip-btn" id="mp-next" title="Next song">⏭</button>
+          </div>
+          
+          <div class="mp-volume-row">
+            <button type="button" class="mp-vol-btn" id="mp-mute" title="Mute / Unmute" aria-label="Mute or unmute">🔊</button>
+            <input type="range" class="mp-volume" id="mp-volume" value="80" min="0" max="100" step="1" aria-label="Volume" />
+          </div>
+        
+          <!-- element that plays the mp3 -->
+          <audio id="mp-audio" preload="metadata"></audio>
+        </div>
+        <!--4 navigation buttons -->
+        <nav class="side-box" aria-label="Main navigation">
+          <div class="box-heading">✿ menu</div>
+          <div class="nav-list">
+            <button class="nav-btn active" data-tab="home">
+              <span>Home</span> <span>♡</span>
+            </button>
+            <button class="nav-btn" data-tab="about">
+              <span>About</span> <span>✧</span>
+            </button>
+            <button class="nav-btn" data-tab="others">
+              <span>Others</span> <span>☆</span>
+            </button>
+            <button class="nav-btn" data-tab="contacts">
+              <span>Contacts</span> <span>✉</span>
+            </button>
+          </div>
+        </nav>
+
+        <!-- interactive mood widget -->
+        <div class="side-box lavender">
+          <div class="box-heading">♪ currently</div>
+          <div class="status-row">
+            <span class="status-label">mood:</span>
+            <span id="mood-display">cozy (๑˃ᴗ˂)ﻭ</span>
+          </div>
+          <div class="status-row">
+            <span class="status-label">watchu doin:</span>
+            <span id="wyd-display">chilling</span>
+          </div>
+          <button class="tiny-btn" id="shuffle-mood-btn">✿ change mood?</button>
+        </div>
+
+        <!-- Philippines live clock -->
+        <div class="side-box blue" style="text-align: center;">
+          <div class="box-heading" style="justify-content: center;">⋆ what time is it?</div>
+          <div style="font-size: 0.8rem; color: #3B7597; font-weight: 700;">My timezone heree </div>
+          <div style="font-size: 0.8rem; color: #2196F3; font-weight: 500;"> <i>Philippine time</i> </div>
+          <div class="counter-digits" id="time-count">--:--</div>
+          <div style="font-size: 0.76rem; color: var(--text-muted); margin-top: 0.45rem;">
+            last updated: dec 2026
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main area -->
+      <main class="main-area">
+
+        <!-- HOME -->
+        <section id="tab-home" class="tab-panel active">
+
+          <div class="content-window">
+            <div class="window-header">
+              <span>♡ welcome!</span>
+              <span>— □ ×</span>
+            </div>
+            <div class="window-body">
+              <p style="font-size: 1.05rem; margin-bottom: 0.65rem;">
+                <strong>Hi hi! Welcome to my portfolio!</strong> <span class="kaomoji">(づ｡◕‿‿◕｡)づ</span>
+              </p>
+              <p style="margin-bottom: 0.7rem;">
+                This portfolio is inspired by the  <a href="https://neocities.org/browse">Neocities</a> website I saw while searching for an initial design for this project and I thought: "Why not try to make one like those?" and came to a conclusion of trying to make a Portfolio like this one which I find very cute. You can look around and explore if you'd like!
+              </p>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">
+                ⋆.ೃ࿔*:･Hope you liked the designs and random stuff I made!
+              </p>
+            </div>
+          </div>
+            
+          <!-- photos and anime favs -->
+          <div class="content-window lavender">
+          <div class="window-header">
+            <span>✧ snapshots &amp; anime shelf</span>
+            <span>— □ ×</span>
+          </div>
+          <div class="window-body">
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.7rem;">
+              random irl moments this year + current comfort watches ♡
+            </p>
+        
+            <div class="photo-dump-grid">
+              <figure class="photo-card">
+                <img src="photos/beach.jpg" alt="Cozy beach moment" />
+                <figcaption>Sunset view at the sea in mid February <br> ~ Calatagan, Batangas</figcaption>
+              </figure>
+              
+              <figure class="photo-card">
+                <img src="photos/eren.jpg" alt="Freedom on the other side" />
+                <figcaption>Tried copying Eren's pose from AOT <br>"Freedom on the other side"</figcaption>
+              </figure>
+              
+              <figure class="photo-card">
+                <img src="photos/mascot.jpg" alt="Mascot at a bazaar" />
+                <figcaption>Cute mascot I saw at a food Bazaar</figcaption>
+              </figure>
+              
+               <figure class="photo-card">
+                <img src="photos/doraemon.jpg" alt="Doraemon!" />
+                <figcaption>Found Doraemon at a bazaar omgg</figcaption>
+              </figure>
+              
+               <figure class="photo-card">
+                <img src="photos/cvsu_main.jpg" alt="At CVSU Main" />
+                <figcaption>University Games at CVSU Main</figcaption>
+              </figure>
+              
+               <figure class="photo-card">
+                <img src="photos/grad.jpg" alt="SHS Graduation" />
+                <figcaption>Finally!! <br> Yes, I survived lol </figcaption>
+              </figure>
+              
+               <figure class="photo-card">
+                <img src="photos/random.jpg" alt="Photoshoot yarn?" />
+                <figcaption>Random photo in photobooth with friends</figcaption>
+              </figure>
+              
+               <figure class="photo-card">
+                <img src="photos/riddle.jpg" alt="Riddle" />
+                <figcaption>Car ride with Riddle from Twisted Wonderland</figcaption>
+              </figure>
+              
+               <figure class="photo-card">
+                <img src="photos/cafe.jpg" alt="Cozy cafe with friends" />
+                <figcaption>Nice coffee night with my friends</figcaption>
+              </figure>
+              
+              <figure class="photo-card">
+                <img src="photos/memen.jpg" alt="ramen" />
+                <figcaption>Ramen with Stephene yay~</figcaption>
+              </figure>
+              
+              <figure class="photo-card">
+                <img src="photos/morning.jpg" alt="Morning after a swim" />
+                <figcaption>Sleepover with my bffs!<br> I look high lmao</figcaption>
+              </figure>
+              
+              <figure class="photo-card">
+                <img src="photos/pictorial.jpg" alt="pic" />
+                <figcaption>Shs Pictorial!</figcaption>
+              </figure>
+            </div>
+        
+            <div class="anime-shelf">
+              <div class="anime-shelf-title">✿ anime I love</div>
+              <div class="anime-tags">
+                <span class="anime-pill">IDOLISH7</span>
+                <span class="anime-pill">Free!</span>
+                <span class="anime-pill">Haikyuu!!</span>
+                <span class="anime-pill">Black Butler</span>
+                <span class="anime-pill">Yuri on Ice!</span>
+                <span class="anime-pill">Visual Prison</span>
+                <span class="anime-pill">Ensemble Stars</span>
+                <span class="anime-pill">Hypnosis Microphone</span>
+                <span class="anime-pill">Given</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section id="tab-about" class="tab-panel">
+
+          <div class="content-window">
+            <div class="window-header">
+              <span>✿ about me.doc</span>
+              <span>— □ ×</span>
+            </div>
+            <div class="window-body">
+              <p style="margin-bottom: 0.75rem;">
+               <span class="kaomoji">✧･ﾟ: *</span> Hello! I'm <strong>Wayne Venice Lomentigar</strong>, a student who's trying to discover new things (especially cute ones). <br>
+               <span class="kaomoji">✧･ﾟ: *</span> I'm a College <strong>Information Technology</strong> student from BSIT - 2C that is trying her best to learn and explore while looking for my forte in the future which is leaning more into <strong>Web Development</strong>.<br>
+               <span class="kaomoji">✧･ﾟ: *</span> I have created a few simple projects starting from Senior High School which started from a <strong>Java</strong> Calculator and Bingo Game which upgraded into <i>Web Designing</i> here in college.<br>
+               <span class="kaomoji">✧･ﾟ: *</span> I am excited and more than willing to learn more in my time here in CVSU because I have a lot of room for improvement which will have a long process.<br>
+               <span class="kaomoji">✧･ﾟ: *</span> Please take your time to explore this portfolio I made and have a look at my works inside!
+              </p>
+            </div>
+          </div>
+            
+              <h3 style="font-size: 1rem; color: var(--pink-deep); margin-bottom: 0.2rem;">⋆ ˚｡⋆୨୧˚ Languages, Tools &amp; Softwares I use and tried ⋆ ˚｡⋆୨୧˚</h3>
+
+          <!-- Languages (slides left) -->
+          <div class="skills-marquee">
+            <div class="skills-track slide-left">
+              <div class="skills-group">
+                <span class="sticker csharp"><img src="logos/csharp.jpg" alt="" class="skill-icon" />C#</span>
+                <span class="sticker html"><img src="logos/html.jpg" alt="" class="skill-icon" />HTML</span>
+                <span class="sticker css"><img src="logos/css.jpg" alt="" class="skill-icon" />CSS</span>
+                <span class="sticker js"><img src="logos/javascript.jpg" alt="" class="skill-icon" />JavaScript</span>
+                <span class="sticker sql"><img src="logos/SQL.jpg" alt="" class="skill-icon" />SQL</span>
+                <span class="sticker mysql"><img src="logos/MySQL.jpg" alt="" class="skill-icon" />MySQL</span>
+                <span class="sticker java"><img src="logos/java.jpg" alt="" class="skill-icon" />Java</span>
+                <span class="sticker cpp"><img src="logos/cpp.jpg" alt="" class="skill-icon" />C++</span>
+              </div>
+              <!-- Exact duplicate for seamless looping -->
+              <div class="skills-group" aria-hidden="true">
+                <span class="sticker csharp"><img src="logos/csharp.jpg" alt="" class="skill-icon" />C#</span>
+                <span class="sticker html"><img src="logos/html.jpg" alt="" class="skill-icon" />HTML</span>
+                <span class="sticker css"><img src="logos/css.jpg" alt="" class="skill-icon" />CSS</span>
+                <span class="sticker js"><img src="logos/javascript.jpg" alt="" class="skill-icon" />JavaScript</span>
+                <span class="sticker sql"><img src="logos/SQL.jpg" alt="" class="skill-icon" />SQL</span>
+                <span class="sticker mysql"><img src="logos/MySQL.jpg" alt="" class="skill-icon" />MySQL</span>
+                <span class="sticker java"><img src="logos/java.jpg" alt="" class="skill-icon" />Java</span>
+                <span class="sticker cpp"><img src="logos/cpp.jpg" alt="" class="skill-icon" />C++</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tools (slides right) -->
+          <div class="skills-marquee">
+            <div class="skills-track slide-right">
+              <div class="skills-group">
+                <span class="sticker csharp"><img src="logos/vs.jpg" alt="" class="skill-icon" />Visual Studio</span>
+                <span class="sticker html"><img src="logos/vscode.jpg" alt="" class="skill-icon" />VS Code</span>
+                <span class="sticker css"><img src="logos/xampp.jpg" alt="" class="skill-icon" />XAMPP</span>
+                <span class="sticker js"><img src="logos/tinkercad.jpg" alt="" class="skill-icon" />Tinkercad</span>
+                <span class="sticker js"><img src="logos/mariadb.jpg" alt="" class="skill-icon" />MariaDB</span>
+                <span class="sticker sql"><img src="logos/netbeans.jpg" alt="" class="skill-icon" />Apache Netbeans</span>
+                <span class="sticker git"><img src="logos/devcpp.jpg" alt="" class="skill-icon" />Dev-C++</span>
+                <span class="sticker js"><img src="logos/github.jpg" alt="" class="skill-icon" />Github</span>
+                <span class="sticker js"><img src="neocities.png" alt="" class="skill-icon" />Neocities</span>
+          
+              </div>
+              <!-- Exact duplicate for seamless looping -->
+              <div class="skills-group" aria-hidden="true">
+                <span class="sticker csharp"><img src="logos/vs.jpg" alt="" class="skill-icon" />Visual Studio</span>
+                <span class="sticker html"><img src="logos/vscode.jpg" alt="" class="skill-icon" />VS Code</span>
+                <span class="sticker css"><img src="logos/xampp.jpg" alt="" class="skill-icon" />XAMPP</span>
+                <span class="sticker js"><img src="logos/tinkercad.jpg" alt="" class="skill-icon" />Tinkercad</span>
+                <span class="sticker js"><img src="logos/mariadb.jpg" alt="" class="skill-icon" />MariaDB</span>
+                <span class="sticker sql"><img src="logos/netbeans.jpg" alt="" class="skill-icon" />Apache Netbeans</span>
+                <span class="sticker git"><img src="logos/devcpp.jpg" alt="" class="skill-icon" />Dev-C++</span>
+                <span class="sticker js"><img src="logos/github.jpg" alt="" class="skill-icon" />Github</span>
+                <span class="sticker js"><img src="neocities.png" alt="" class="skill-icon" />Neocities</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-window mint">
+            <div class="window-header">
+              <span>⋆ little things I like</span>
+              <span>— □ ×</span>
+            </div>
+            <div class="window-body">
+              <div class="likes-grid">
+                <div class="like-card">🎤 singing</div>
+                <div class="like-card">🎧 listening to music</div>
+                <div class="like-card">📱 cozy late-night scrolling</div>
+                <div class="like-card">🌸 cute things</div>
+                <div class="like-card">🎮 playing games</div>
+                <div class="like-card">🐱 cats</div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- OTHERS -->
+        <section id="tab-others" class="tab-panel">
+
+          <div class="content-window blue">
+            <div class="window-header">
+              <span>⋆ projects &amp; goodies</span>
+              <span>— □ ×</span>
+            </div>
+            <div class="window-body">
+              <div class="project-grid">
+                <article class="project-card">
+                  <div>
+                    <img src="codes/calculator.png" alt="Java Calculator preview" />
+                    <span class="project-tag">Java</span>
+                    <h4>Calculator</h4>
+                    <p>My first ever project which is a Java Swing Calculator which is fully functional including the decimals.</p>
+                  </div>
+                  <button type="button" class="pill-link view-code-btn" data-code="calc">view code →</button>
+                </article>
+                
+                <article class="project-card">
+                  <div>
+                    <img src="codes/Bingo_java.png" alt="Bingo Java" />
+                    <span class="project-tag">Java</span>
+                    <h4>Bingo Game</h4>
+                    <p>A Bingo Game we made when I was on SHS which was later on used for future projects like our other bingo works.</p>
+                  </div>
+                  <button type="button" class="pill-link view-code-btn" data-code="javab">view code →</button>
+                </article>
+              
+                <article class="project-card">
+                  <div>
+                    <img src="codes/bingo_cpp.png" alt="Bingo C++ preview" />
+                    <span class="project-tag">C++</span>
+                    <span class="project-tag">Final Project</span>
+                    <h4>Bingo Game</h4>
+                    <p>We took inspiration from my first Bingo Project which is the <strong>Java Bingo Game</strong> that we worked hard to translate into C++ and improve it with better design and functions.</p>
+                  </div>
+                  <button type="button" class="pill-link view-code-btn" data-code="bingo">view code →</button>
+                </article>
+              
+                <article class="project-card">
+                  <div>
+                    <img src="codes/grade_eval.png" alt="Grade Evaluator preview" />
+                    <span class="project-tag">C#</span>
+                    <span class="project-tag">GUI</span>
+                    <h4>Grade Evaluator</h4>
+                    <p>A Lab Activity for DCIT 50 which is a grade evaluator, I decided to design it with cats.</p>
+                  </div>
+                  <button type="button" class="pill-link view-code-btn" data-code="grades">view code →</button>
+                </article>
+              
+                <article class="project-card">
+                  <div>
+                    <img src="codes/reg_form.jpg" alt="Registration Form preview" />
+                    <span class="project-tag">C#</span>
+                    <span class="project-tag">GUI</span>
+                    <h4>Registration Form</h4>
+                    <p>Another Lab Activity for DCIT 50 where we had to create a Registration Form that shows the details at the end like a receipt.</p>
+                  </div>
+                  <button type="button" class="pill-link view-code-btn" data-code="form">view code →</button>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTACTS -->
+        <section id="tab-contacts" class="tab-panel">
+
+          <div class="content-window">
+            <div class="window-header">
+              <span>✉ send me a note!</span>
+              <span>— □ ×</span>
+            </div>
+            <div class="window-body">
+              <form class="contact-form" id="contact-form" action="https://formspree.io/f/moewpzwo" method="POST">
+                <div class="form-group">
+                  <label for="sender-name">your name / nickname ♡</label>
+                  <input type="text" id="sender-name" name="name" placeholder="e.g. mochi" required />
+                </div>
+                <div class="form-group">
+                  <label for="sender-email">email address</label>
+                  <input type="email" id="sender-email" name="email" placeholder="mamamo@example.com" required />
+                </div>
+                <div class="form-group">
+                  <label for="sender-message">message</label>
+                  <textarea id="sender-message" name="message" rows="4" placeholder="say hi or leave a cute note! (づ｡◕‿‿◕｡)づ" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">send message ✧</button>
+              </form>
+              <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <div class="content-window lavender">
+            <div class="window-header">
+              <span>✿ find me elsewhere</span>
+              <span>— □ ×</span>
+            </div>
+            <div class="window-body">
+              <div class="social-grid">
+                <a href="https://github.com/Yumiyumimii1" target="_blank" rel="noopener" class="social-btn social-github">★ GitHub</a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=waynevenice.lomentigar@cvsu.edu.ph" target="_blank" rel="noopener" class="social-btn social-email">✉ Email</a>
+                <a href="#contacts" class="social-btn social-discord" id="discord-copy-btn">💬 Discord</a>
+                <a href="https://www.facebook.com/WayneVenice" target="_blank" rel="noopener" class="social-btn social-fb">ⓕ Facebook</a>
+                <a href="https://www.instagram.com/weyn_benays" target="_blank" rel="noopener" class="social-btn social-ig">🅾 𝐈𝐧𝐬𝐭𝐚𝐠𝐫𝐚𝐦</a>
+              </div>
+              <p id="discord-hint" style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.6rem; text-align: center;"></p>
+            </div>
+          </div>
+
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      © 2026 Wayne Venice Lomentigar ⋆ made with HTML, CSS &amp; JavaScript ♡ <br>
+      <span style="font-size: 0.78rem;">thank you for visiting my portfolio (｡•̀ᴗ-)✧</span>
+    </footer>
+  </div>
+      <div class="code-modal" id="code-modal">
+      <div class="code-modal-box">
+        <div class="window-header">
+          <span id="code-modal-title">code preview</span>
+          <button type="button" class="code-close-btn" id="code-close-btn" aria-label="Close">×</button>
+        </div>
+        <div class="code-modal-body">
+          <pre><code id="code-modal-content"></code></pre>
+        </div>
+      </div>
+    </div>
+  <!-- JavaScript neyy -->
+  <script>
+    // Tab navigation (Home, About, Others, Contacts)
+    const navButtons = document.querySelectorAll('.nav-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    navButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const targetTab = btn.getAttribute('data-tab');
+
+        navButtons.forEach((b) => b.classList.remove('active'));
+        tabPanels.forEach((panel) => panel.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(`tab-${targetTab}`).classList.add('active');
+      });
+    });
+
+    // "Currently" mood and song changer
+    const moods = [
+      'cozy (๑˃ᴗ˂)ﻭ',
+      'sleepy (っ˘ω˘ς )',
+      'motivated ✧( •̀ .̫ •́ )✧',
+      'happy (づ｡◕‿‿◕｡)づ',
+      'focused ( •̀_•́ )✎'
+    ];
+    const wyds = [
+      'chilling',
+      'nappingg',
+      'workingg',
+      'smilingg',
+      'studyy'
+    ];
+
+    let statusIndex = 0;
+    const moodDisplay = document.getElementById('mood-display');
+    const wydDisplay = document.getElementById('wyd-display');
+    document.getElementById('shuffle-mood-btn').addEventListener('click', () => {
+      statusIndex = (statusIndex + 1) % moods.length;
+      moodDisplay.textContent = moods[statusIndex];
+      wydDisplay.textContent = wyds[statusIndex];
+    });
+
+    //contact form
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      formFeedback.style.display = 'block';
+      formFeedback.textContent = 'sending...';
+      
+      try{
+        const res = await fetch(contactForm.action, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { Accept: 'application/json' }
+        });
+        if (res.ok) {
+          contactForm.reset();
+          formFeedback.style.display = 'block';
+          formFeedback.textContent = 'note sent! ♡'; 
+        } else {
+          formFeedback.style.display = 'block';
+          formFeedback.textContent = 'could not send, please try again in a moment.';
+        }
+      } catch {
+        formFeedback.style.display = 'block';
+        formFeedback.textContent = 'network error... please check your connection.';
+      }
+    });
+    
+    // discord handle
+    document.getElementById('discord-copy-btn').addEventListener('click', (e) => {
+      e.preventDefault();
+      const handle = '@yabai._.';
+      const tempInput = document.createElement('input');
+      tempInput.value = handle;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const hint = document.getElementById('discord-hint');
+      hint.textContent = `Copied ${handle} to clipboard! ♡`;
+      setTimeout(() => { hint.textContent = ''; }, 3000);
+    });
+    // opening screen fade in and out
+      const splashScreen = document.getElementById('splash-screen');
+      const enterBtn = document.getElementById('enter-btn');
+
+      document.body.style.overflow = 'hidden';
+
+      enterBtn.addEventListener('click', () => {
+       splashScreen.classList.add('fade-out');
+        document.body.style.overflow = '';
+        setTimeout(() => {
+        splashScreen.style.display = 'none';
+      }, 500);
+    });   
+        
+        // music player
+        const playlist = [
+        { title: 'deadman 死人', src: 'https://files.catbox.moe/uya9zi.mp3' },
+        { title: 'weng_weng', src: 'https://files.catbox.moe/7eijkc.mp3' },
+        { title: 'Lifetime-Ben&Ben', src: 'https://files.catbox.moe/yhq5uh.mp3' },
+        { title: 'Renai Circulation', src: 'https://files.catbox.moe/w026ae.mp3' },
+        { title: 'Beer-Itchyworms', src: 'https://files.catbox.moe/oub65d.mp3' },
+        { title: 'Kawaikute Gomen ~ HoneyWorks', src: 'https://files.catbox.moe/itnh3l.mp3' },
+        { title: 'Pahina-COJ', src: 'https://files.catbox.moe/vcl992.mp3'}
+        ];
+
+        let trackIndex = 0;
+        const audio = document.getElementById('mp-audio');      
+        const playBtn = document.getElementById('mp-play');
+        const prevBtn = document.getElementById('mp-prev');
+        const nextBtn = document.getElementById('mp-next');
+        const progress = document.getElementById('mp-progress');
+        const titleEl = document.getElementById('mp-title');
+
+      function loadTrack(index) {
+        titleEl.textContent = playlist[index].title;
+        audio.src = playlist[index].src;
+        progress.value = 0;
+      }
+
+      function togglePlay() {
+        if (audio.paused) {
+          audio.play();
+          playBtn.textContent = '⏸';
+        } else {
+          audio.pause();
+          playBtn.textContent = '▶';
+        }
+      }
+      
+      playBtn.addEventListener('click', togglePlay);
+      
+      prevBtn.addEventListener('click', () => {
+        trackIndex = (trackIndex - 1 + playlist.length) % playlist.length;
+        loadTrack(trackIndex);
+        audio.play();
+        playBtn.textContent = '⏸';
+      });
+      
+      nextBtn.addEventListener('click', () => {
+        trackIndex = (trackIndex + 1) % playlist.length;
+        loadTrack(trackIndex);
+        audio.play();
+        playBtn.textContent = '⏸';
+      });
+      
+      // Move slider as song plays
+      audio.addEventListener('timeupdate', () => {
+        if (audio.duration) {
+          progress.value = (audio.currentTime / audio.duration) * 100;
+        }
+      });
+      
+      // Jump to spot when slider is dragged
+      progress.addEventListener('input', () => {
+        if (audio.duration) {
+          audio.currentTime = (progress.value / 100) * audio.duration;
+        }
+      });
+      
+      // Automatically play next song when current one finishes
+      audio.addEventListener('ended', () => {
+        nextBtn.click();
+      });
+      
+      // Load the first track on page load
+      loadTrack(trackIndex);
+      const muteBtn = document.getElementById('mp-mute');
+      const volumeSlider = document.getElementById('mp-volume');
+      let lastVolume = 0.8;
+      
+      audio.volume = lastVolume;
+      
+      function syncVolumeIcon() {
+        if (audio.muted || audio.volume === 0) {
+          muteBtn.textContent = '🔇';
+        } else if (audio.volume < 0.5) {
+          muteBtn.textContent = '🔉';
+        } else {
+          muteBtn.textContent = '🔊';
+        }
+      }
+      
+      volumeSlider.addEventListener('input', () => {
+        const vol = Number(volumeSlider.value) / 100;
+        audio.volume = vol;
+        audio.muted = vol === 0;
+        if (vol > 0) lastVolume = vol;
+        syncVolumeIcon();
+      });
+      
+      muteBtn.addEventListener('click', () => {
+        if (audio.muted || audio.volume === 0) {
+          audio.muted = false;
+          audio.volume = lastVolume || 0.8;
+          volumeSlider.value = Math.round(audio.volume * 100);
+        } else {
+          lastVolume = audio.volume;
+          audio.muted = true;
+          volumeSlider.value = 0;
+        }
+        syncVolumeIcon();
+      });
+      
+      syncVolumeIcon();
+
+    // live clock, PHILIPPINE TIME yan bes
+    const clockEl = document.getElementById('time-count');
+  
+    function updateClock() {
+      if (!clockEl) return;
+      const now = new Date();
+      clockEl.textContent = now.toLocaleTimeString('en-US', {
+        timeZone: 'Asia/Manila',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: false
+      });
+    }
+  
+    updateClock();
+    setInterval(updateClock, 1000);
+
+      //code preview pop-up
+      const projectFiles = {
+      calc: { title: 'Calculator.java', file: 'codes/java_calc.txt' },
+      javab:{ title: 'bingo.java', file: 'codes/Bingo_java.txt'},
+      bingo: { title: 'bingo.cpp', file: 'codes/bingo_cpp.txt' },
+      grades: { title: 'grade_eval.txt', file: 'codes/grade_eval.txt' },
+      form:{ title: 'regform.ueue', file: 'codes/reg_form.txt'}
+    };
+    
+      const codeModal = document.getElementById('code-modal');
+      const codeTitle = document.getElementById('code-modal-title');
+      const codeContent = document.getElementById('code-modal-content');
+      const codeCloseBtn = document.getElementById('code-close-btn');
+    
+      document.querySelectorAll('.view-code-btn').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const key = btn.getAttribute('data-code');
+          const item = projectFiles[key];
+          if (!item || !codeModal) return;
+    
+          codeTitle.textContent = item.title;
+          codeContent.textContent = 'Loading code...';
+          codeModal.classList.add('open');
+    
+          try {
+            const res = await fetch(item.file);
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            codeContent.textContent = await res.text();
+          } catch (err) {
+            codeContent.textContent = `Couldn't load ${item.file}. Check that the file exists in your GitHub repo and view via GitHub Pages or Live Server (not file://).`;
+          }
+        });
+      });
+    
+      codeCloseBtn?.addEventListener('click', () => codeModal.classList.remove('open'));
+      codeModal?.addEventListener('click', (e) => {
+        if (e.target === codeModal) codeModal.classList.remove('open');
+      });
+</script>
+</body>
+</html>

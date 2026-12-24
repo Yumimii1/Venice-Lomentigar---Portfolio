@@ -1,0 +1,147 @@
+﻿FORM 1:
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+
+namespace Lomentigar_Lab3
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+
+        }
+
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Form2 var = new Form2();
+            var.label7.Text = textBox1.Text;
+            var.Show();
+            this.Hide();
+        }
+
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+
+        }
+    }
+}
+
+
+FORM 2:
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+
+namespace Lomentigar_Lab3
+{
+    public partial class Form2 : Form
+    {
+        public Form2()
+        {
+            InitializeComponent();
+        }
+
+
+        private void Form2_Load(object sender, EventArgs e)
+        {
+
+
+        }
+
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+
+        }
+
+
+        private void label8_Click(object sender, EventArgs e)
+        {
+
+
+        }
+
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            int gradeMath = Convert.ToInt32(textBox1.Text);
+            int gradeEnglish = Convert.ToInt32(textBox2.Text);
+            int gradeScience = Convert.ToInt32(textBox3.Text);
+
+
+            int ave = (gradeMath + gradeEnglish + gradeScience) / 3;
+
+
+            label8.Text = ave.ToString();
+
+
+            if (ave >= 90 && ave <= 100)
+            {
+                label9.Text = "EXCELLENT";
+            }
+
+
+            else if (ave >= 85)
+            {
+                label9.Text = "VERY GOOD";
+            }
+
+
+            else if (ave >= 75)
+            {
+                label9.Text = "PASSED";
+            }
+            else
+            {
+                label9.Text = "FAILED";
+            }
+        }
+
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+
+        }
+
+
+        private void label7_Click(object sender, EventArgs e)
+        {
+
+
+        }
+
+
+        private void label6_Click(object sender, EventArgs e)
+        {
+
+
+        }
+    }
+}
